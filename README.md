@@ -1,5 +1,28 @@
 # 🚀 Prompt Extractor
 
+## Instagram v2 — source-grounded extraction
+
+The new Instagram v2 entry point extracts prompt occurrences from captured
+screenshots and HTML, with local multimodal transcription, deterministic
+boundary rules, semantic recovery, exact source spans, multi-page assembly,
+and MongoDB-compatible metadata.
+
+```bash
+python pipelines/run_pipeline_instagram_v2.py --help
+python pipelines/run_pipeline_instagram_v2.py --input-dir data/instagram
+```
+
+By default, the new entry point stages candidates and evidence locally. Use
+`--write-mongo` to explicitly insert into `prompt_extractor.prompt_library`.
+See [Instagram v2 documentation](docs/instagram_v2.md) for configuration,
+verification, limitations and migration instructions.
+
+The v2 entry point starts at the captured evidence stage. The original email
+ingestion, URL processing and Instagram capture entry points remain available
+and unchanged. Other extraction workflows are outside this release's scope.
+
+## Original pipeline documentation (historical)
+
 ## 🧠 Overview
 
 Prompt Extractor is an end-to-end data pipeline designed to collect, process, and structure prompts from social media platforms.

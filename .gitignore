@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Instagram v2 extraction evidence, model cache and review journals
+/data/instagram/v2/
